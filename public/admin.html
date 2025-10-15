@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Chatbot Admin Dashboard</title>
+  <style>
+    body { font-family: sans-serif; padding: 2em; max-width: 800px; margin: auto; }
+    h1 { text-align: center; }
+    .stat { margin: 1em 0; font-size: 1.2em; }
+  </style>
+</head>
+<body>
+  <h1>Admin Dashboard</h1>
+  <div class="stat" id="totalSessions">Loading total sessions...</div>
+  <div class="stat" id="totalMessages">Loading total messages...</div>
+  <div class="stat" id="escalationCount">Loading escalation count...</div>
+
+  <script>
+    async function loadStats() {
+      const res = await fetch('/admin/stats');
+      const data = await res.json();
+      document.getElementById('totalSessions').textContent = `Total chat sessions: ${data.totalSessions}`;
+      document.getElementById('totalMessages').textContent = `Total messages exchanged: ${data.totalMessages}`;
+      document.getElementById('escalationCount').textContent = `Total escalations: ${data.escalationCount}`;
+    }
+    loadStats();
+  </script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+[
+  { "question": "How do I reset my password?", "answer": "Click on 'Forgot Password' at login to reset your password." },
+  { "question": "What are your support hours?", "answer": "We provide 24/7 customer support." },
+  { "question": "How can I contact customer support?", "answer": "You can email us at support@example.com or call 123-456-7890." },
+  { "question": "What is your refund policy?", "answer": "You can request a refund within 30 days of purchase." },
+  { "question": "Do you offer international shipping?", "answer": "Yes, we ship worldwide with additional shipping charges." },
+  { "question": "Can I change or cancel my order?", "answer": "You can change or cancel your order within 24 hours of placing it." }
+]

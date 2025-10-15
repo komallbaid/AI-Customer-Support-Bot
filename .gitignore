@@ -1,0 +1,25 @@
+# Node modules folder - large dependencies, recreate with npm install
+node_modules/
+
+# Environment variable file with secrets (API keys)
+.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VSCode settings folder
+.vscode/
+
+# Optional: Mac system files
+.AppleDouble
+
+# Optional: Ignore build folders or generated files if any
+dist/
+build/

@@ -1,0 +1,250 @@
+{
+  "sessions": {
+    "testuser": [
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "What are your support hours??"
+      },
+      {
+        "role": "assistant",
+        "content": "We provide 24/7 customer support."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How can I contact customer support?"
+      },
+      {
+        "role": "assistant",
+        "content": "You can email us at support@example.com or call 123-456-7890."
+      },
+      {
+        "role": "user",
+        "content": "How can I contact customer support?"
+      },
+      {
+        "role": "assistant",
+        "content": "You can email us at support@example.com or call 123-456-7890."
+      },
+      {
+        "role": "user",
+        "content": "Do you offer international shipping?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, we ship worldwide with additional shipping charges."
+      },
+      {
+        "role": "user",
+        "content": "Can I change or cancel my order?"
+      },
+      {
+        "role": "assistant",
+        "content": "You can change or cancel your order within 24 hours of placing it."
+      },
+      {
+        "role": "user",
+        "content": "You offer international shipping?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, we ship worldwide with additional shipping charges."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "What are your support hours?"
+      },
+      {
+        "role": "assistant",
+        "content": "We provide 24/7 customer support."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      }
+    ],
+    "guest": [
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "how do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      }
+    ],
+    "Komal": [
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      }
+    ],
+    "Harrguhjsd": [
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      }
+    ],
+    "kc": [
+      {
+        "role": "user",
+        "content": "How do I reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      }
+    ],
+    "kbb": [],
+    "jods": [],
+    "kb": [
+      {
+        "role": "user",
+        "content": "How do i reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      },
+      {
+        "role": "user",
+        "content": "How do i reset my password?"
+      },
+      {
+        "role": "assistant",
+        "content": "Click on 'Forgot Password' at login to reset your password."
+      }
+    ]
+  }
+}

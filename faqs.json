@@ -4,5 +4,8 @@
   { "question": "How can I contact customer support?", "answer": "You can email us at support@example.com or call 123-456-7890." },
   { "question": "What is your refund policy?", "answer": "You can request a refund within 30 days of purchase." },
   { "question": "Do you offer international shipping?", "answer": "Yes, we ship worldwide with additional shipping charges." },
-  { "question": "Can I change or cancel my order?", "answer": "You can change or cancel your order within 24 hours of placing it." }
+  { "question": "Can I change or cancel my order?", "answer": "You can change or cancel your order within 24 hours of placing it." },
+  { "question": "How do I track my order?", "answer": "Visit the 'My Orders' page and click 'Track Order'." },
+  { "question": "What payment methods do you accept?", "answer": "We accept all major credit cards, UPI, and PayPal." },
+  { "question": "How do I update my shipping address?", "answer": "Go to your profile settings and update your address in the 'Shipping Info' section." }
 ]

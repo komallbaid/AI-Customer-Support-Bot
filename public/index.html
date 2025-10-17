@@ -2,6 +2,7 @@
 <html>
 <head>
     <title>AI Customer Chatbot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="chat.css">
 </head>
 <body>
@@ -28,6 +29,10 @@
         <input id="query" autocomplete="off" placeholder="Type your message..." style="width: 67%; padding:0.7em; border-radius:10px; border:1px solid #ddd;"/>
         <button id="send" type="submit" style="margin-left:10px; border:none; background:#2ebf91; color:white; padding:0.7em 2em; border-radius:12px; font-size:1em; cursor:pointer;">Send</button>
         <button id="clear-chat" type="button" style="margin-left:10px; background:#8360c3; color:#fff; border:none; border-radius:8px; padding:0.5em 1.2em; font-size:1em; cursor:pointer;">Clear</button>
+        <button id="view-history" style="margin-left: 12px; padding: 0.5em 1.5em; border-radius: 8px; background: #8360c3; color: white; border: none; cursor: pointer;">
+            View History
+        </button>
+
     </form>
 
     <script>
@@ -83,14 +88,15 @@
             const typingBubble = document.getElementById('typing-indicator');
             if (typingBubble) typingBubble.remove();
         }
-        function renderMsg(msg, sender, timestamp) {
+        function renderMsg(msg, sender, timestamp, isEscalation=false) {
+            const escalateClass= isEscalation? 'msg-escalate': '';
             chat.innerHTML += `
-                <div class="msg-row">
-                <span class="avatar ${sender}">${sender === 'user' ? '👤' : '🤖'}</span>
-                <div class="msg-bubble msg-${sender}">
-                    ${msg}
-                    <div class="timestamp">${timestamp}</div>
-                </div>
+                <div class="msg-row ${escalateClass}" >
+                    <span class="avatar ${sender}">${sender === 'user' ? '👤' : '🤖'}</span>
+                    <div class="msg-bubble msg-${sender}">
+                        ${msg}
+                        <div class="timestamp">${timestamp}</div>
+                    </div>
                 </div>
             `;
             chat.scrollTop = chat.scrollHeight;
@@ -111,7 +117,7 @@
             const data = await res.json();
             removeTyping();
             if(data.escalate){
-                renderEscalation();
+                renderMsg(data.reply,'bot',new Date().toLocaleTimeString(), true);
             }
             else renderMsg(data.reply, 'bot', new Date().toLocaleTimeString());
         };
@@ -125,6 +131,11 @@
             `;
             chat.scrollTop=chat.scrollHeight;
         }
+        document.getElementById('view-history').onclick = function() {
+            window.location.href = 'history.html';
+        };
+
+
     </script>
 </body>
 </html>

@@ -1,78 +1,8 @@
 {
   "sessions": {
-    "testuser": [
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      },
-      {
-        "role": "user",
-        "content": "What are your support hours??"
-      },
-      {
-        "role": "assistant",
-        "content": "We provide 24/7 customer support."
-      },
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      },
-      {
-        "role": "user",
-        "content": "How can I contact customer support?"
-      },
-      {
-        "role": "assistant",
-        "content": "You can email us at support@example.com or call 123-456-7890."
-      },
-      {
-        "role": "user",
-        "content": "How can I contact customer support?"
-      },
-      {
-        "role": "assistant",
-        "content": "You can email us at support@example.com or call 123-456-7890."
-      },
-      {
-        "role": "user",
-        "content": "Do you offer international shipping?"
-      },
-      {
-        "role": "assistant",
-        "content": "Yes, we ship worldwide with additional shipping charges."
-      },
-      {
-        "role": "user",
-        "content": "Can I change or cancel my order?"
-      },
-      {
-        "role": "assistant",
-        "content": "You can change or cancel your order within 24 hours of placing it."
-      },
-      {
-        "role": "user",
-        "content": "You offer international shipping?"
-      },
-      {
-        "role": "assistant",
-        "content": "Yes, we ship worldwide with additional shipping charges."
-      },
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      },
+    "komal": [],
+    "guest1": [],
+    "guest2": [
       {
         "role": "user",
         "content": "What are your support hours?"
@@ -80,44 +10,12 @@
       {
         "role": "assistant",
         "content": "We provide 24/7 customer support."
-      },
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      },
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      },
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      },
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
       }
     ],
     "guest": [
       {
         "role": "user",
-        "content": "How do I reset my password?"
+        "content": "how to reset password?"
       },
       {
         "role": "assistant",
@@ -125,7 +23,15 @@
       },
       {
         "role": "user",
-        "content": "how do I reset my password?"
+        "content": "I am not sure how to do?"
+      },
+      {
+        "role": "assistant",
+        "content": "To reset your password, you can follow these steps:\n\n1. **Go to the login page**: Open the website or app where you want to reset your password.\n2. **Click on \"Forgot Password\"**: Look for a link or button that says \"Forgot Password\" or \"Reset Password\". Click on it.\n3. **Enter your username or email**: You will be asked to enter your username or email address associated with your account.\n4. **Verify your account**: You may be asked to verify your account by answering a security question or entering a verification code sent to your email or phone.\n5. **Create a new password**: Once your account is verified, you will be prompted to create a new password. Choose a strong and unique password.\n6. **Confirm your new password**: You may be asked to confirm your new password by re-entering it.\n7. **Save your changes**: Click on \"Save\" or \"Submit\" to save your new password.\n\nIf you're still having trouble, you can try:\n\n* Checking your email for a password reset link\n* Contacting the website's support team for assistance\n* Trying a different browser or device\n\nRemember to choose a strong and unique password to keep your account secure!"
+      },
+      {
+        "role": "user",
+        "content": "?"
       },
       {
         "role": "assistant",
@@ -133,7 +39,60 @@
       },
       {
         "role": "user",
-        "content": "How do I reset my password?"
+        "content": "not sure"
+      },
+      {
+        "role": "assistant",
+        "content": "Let's break it down step by step:\n\n1. **Go to the login page**: Open the website or app where you want to reset your password.\n2. **Click on \"Forgot Password\"**: Look for a link or button that says \"Forgot Password\" or \"Reset Password\". Click on it.\n3. **Enter your username or email**: You will be asked to enter your username or email address associated with your account.\n4. **Verify your account**: You may be asked to verify your account by answering a security question or entering a verification code sent to your email or phone.\n5. **Create a new password**: Once your account is verified, you will be prompted to create a new password. Choose a strong and unique password.\n6. **Confirm your new password**: You may be asked to confirm your new password by re-entering it.\n7. **Save your changes**: Click on \"Save\" or \"Submit\" to save your new password.\n\nIf you're still unsure, please provide more details about the issue you're facing, such as:\n\n* What website or app are you trying to reset your password for?\n* What error message are you seeing?\n* Have you tried resetting your password before?\n\nI'll do my best to help you troubleshoot the issue!"
+      },
+      {
+        "role": "user",
+        "content": "not sure"
+      },
+      {
+        "role": "assistant",
+        "content": "Let's try to figure it out together. Can you please tell me:\n\n1. **What device are you using**: Are you using a computer, phone, or tablet?\n2. **What website or app**: Are you trying to reset your password for a specific website or app, such as Facebook, Gmail, or something else?\n3. **What have you tried so far**: Have you clicked on \"Forgot Password\" or tried to reset your password in any way?\n\nThis information will help me better understand your situation and provide more tailored guidance.\n\nIf you're still unsure, you can also try:\n\n* Checking the website's help section or FAQ page for password reset instructions\n* Contacting the website's support team for assistance\n* Searching online for password reset instructions specific to the website or app you're using\n\nI'm here to help, so don't worry if you're not sure - we'll figure it out together!"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm escalating your question to a human support agent.",
+        "escalate": true
+      },
+      {
+        "role": "user",
+        "content": "i am not sure"
+      },
+      {
+        "role": "assistant",
+        "content": "Sorry, the AI service is currently unavailable."
+      },
+      {
+        "role": "user",
+        "content": "not sure"
+      },
+      {
+        "role": "assistant",
+        "content": "Sorry, the AI service is currently unavailable."
+      },
+      {
+        "role": "user",
+        "content": "hello"
+      },
+      {
+        "role": "assistant",
+        "content": "Sorry, the AI service is currently unavailable."
+      },
+      {
+        "role": "user",
+        "content": "not sure"
+      },
+      {
+        "role": "assistant",
+        "content": "Sorry, the AI service is currently unavailable."
+      },
+      {
+        "role": "user",
+        "content": "how do i reset password?"
       },
       {
         "role": "assistant",
@@ -141,7 +100,23 @@
       },
       {
         "role": "user",
-        "content": "How do I reset my password?"
+        "content": "okay thanks"
+      },
+      {
+        "role": "assistant",
+        "content": "Sorry, the AI service is currently unavailable."
+      },
+      {
+        "role": "user",
+        "content": "hey"
+      },
+      {
+        "role": "assistant",
+        "content": "Sorry, the AI service is currently unavailable."
+      },
+      {
+        "role": "user",
+        "content": "how to reset password?"
       },
       {
         "role": "assistant",
@@ -149,89 +124,144 @@
       },
       {
         "role": "user",
-        "content": "How do I reset my password?"
+        "content": "okay"
       },
       {
         "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      },
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      },
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      },
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      },
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      },
-      {
-        "role": "user",
-        "content": "How do I reset my password?"
-      },
-      {
-        "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
+        "content": "Sorry, the AI service is currently unavailable."
       }
     ],
-    "Komal": [
+    "abcd": [],
+    "a": [
       {
         "role": "user",
-        "content": "How do I reset my password?"
+        "content": "hey!"
+      },
+      {
+        "role": "assistant",
+        "content": "It's nice to meet you. Is there something I can help you with or would you like to chat?"
+      },
+      {
+        "role": "user",
+        "content": "how do i reset password?"
       },
       {
         "role": "assistant",
         "content": "Click on 'Forgot Password' at login to reset your password."
-      }
-    ],
-    "Harrguhjsd": [
+      },
       {
         "role": "user",
-        "content": "How do I reset my password?"
+        "content": "i am not sure"
       },
       {
         "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
-      }
-    ],
-    "kc": [
+        "content": "To reset your password, you can try the following steps:\n\n1. **Go to the login page**: Navigate to the login page of the website, app, or service you're trying to access.\n2. **Click on \"Forgot Password\"**: Look for a \"Forgot Password\" or \"Reset Password\" link, usually found below the login fields.\n3. **Enter your email or username**: Type in the email address or username associated with your account.\n4. **Follow the instructions**: You'll likely receive an email with a password reset link or instructions on how to create a new password.\n5. **Create a new password**: Choose a strong and unique password, and make sure to save it securely.\n\nIf you're still having trouble, you can also try:\n\n* Checking your email spam folder for the password reset email\n* Contacting the website's support team for assistance\n* Using a password manager to generate and store complex passwords\n\nLet me know if you have any specific questions or need further help!"
+      },
       {
         "role": "user",
-        "content": "How do I reset my password?"
+        "content": "not sure"
       },
       {
         "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
+        "content": "Let's try to figure it out together.\n\nCan you please tell me:\n\n1. What type of account are you trying to reset the password for (e.g. email, social media, online banking, etc.)?\n2. What device are you using to try to reset the password (e.g. computer, phone, tablet)?\n3. Have you tried clicking on \"Forgot Password\" or a similar link, and if so, what happened?\n\nAny additional details you can provide will help me better understand the issue and give you more tailored guidance."
+      },
+      {
+        "role": "user",
+        "content": "not sure"
+      },
+      {
+        "role": "assistant",
+        "content": "It can be frustrating when we're not sure what to do.\n\nLet's take a step back and start from the beginning. Can you tell me what made you want to reset your password in the first place? For example:\n\n* Did you forget your password?\n* Is your account locked out?\n* Are you trying to access a new device or browser?\n* Did you receive a notification to update your password?\n\nSometimes, talking through the issue can help clarify things. I'm here to listen and help if I can!"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm escalating your question to a human support agent.",
+        "escalate": true
+      },
+      {
+        "role": "user",
+        "content": "okay thanks"
+      },
+      {
+        "role": "assistant",
+        "content": "Sorry, the AI service is currently unavailable."
+      },
+      {
+        "role": "user",
+        "content": "okay"
+      },
+      {
+        "role": "assistant",
+        "content": "Sorry, the AI service is currently unavailable."
       }
     ],
-    "kbb": [],
-    "jods": [],
+    "kef": [
+      {
+        "role": "user",
+        "content": "hi"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, we ship worldwide with additional shipping charges."
+      },
+      {
+        "role": "user",
+        "content": "not sure"
+      },
+      {
+        "role": "assistant",
+        "content": "It seems like we just started our conversation, and I didn't provide any context for shipping. Let's start fresh! How can I help you today?"
+      },
+      {
+        "role": "user",
+        "content": "not sure"
+      },
+      {
+        "role": "assistant",
+        "content": "That's okay. We can just chat and see where the conversation goes. Is there something on your mind that you'd like to talk about, or are you just looking for some company? I'm here to listen and help if I can."
+      },
+      {
+        "role": "user",
+        "content": "not sure"
+      },
+      {
+        "role": "assistant",
+        "content": "Sometimes it's nice to just have someone to talk to, even if you're not sure what's on your mind. I can ask you some fun questions to get us started, if you'd like. We could talk about your favorite hobbies, movies, books, or anything else that interests you. Or we could play a game, like \"Would you rather...\" or \"Two truths and a lie.\" What sounds good to you?"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm escalating your question to a human support agent.",
+        "escalate": true
+      },
+      {
+        "role": "user",
+        "content": "thanks"
+      },
+      {
+        "role": "assistant",
+        "content": "I didn't actually escalate your question, I was just chatting with you. But if you ever need help with something specific, I'm here to assist you. Otherwise, we can just keep chatting and see where the conversation goes. How's your day going so far?"
+      },
+      {
+        "role": "user",
+        "content": "then escalate"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm a large language model, I don't have the ability to escalate your question to a human support agent. I'm the one providing support here, and I'll do my best to help with any questions or topics you'd like to discuss. If you have a specific issue or question, I'll do my best to provide a helpful response. What's on your mind?"
+      },
+      {
+        "role": "user",
+        "content": "okay bye"
+      },
+      {
+        "role": "assistant",
+        "content": "It was nice chatting with you, even if we didn't get to talk about anything in particular. If you ever want to chat again or need help with something, feel free to come back and say hi. Have a great day! Bye!"
+      }
+    ],
     "kb": [
       {
         "role": "user",
-        "content": "How do i reset my password?"
+        "content": "how do i reset password"
       },
       {
         "role": "assistant",
@@ -239,12 +269,21 @@
       },
       {
         "role": "user",
-        "content": "How do i reset my password?"
+        "content": "okay"
       },
       {
         "role": "assistant",
-        "content": "Click on 'Forgot Password' at login to reset your password."
+        "content": "To reset your password, you can usually follow these steps:\n\n1. **Go to the login page**: Navigate to the website or app where you want to reset your password.\n2. **Click on \"Forgot Password\"**: Look for a link or button that says \"Forgot Password\" or \"Reset Password\". Click on it.\n3. **Enter your username or email**: You'll be asked to enter your username or email address associated with the account.\n4. **Verify your identity**: You may be asked to verify your identity through a security question, a verification code sent to your email or phone, or another method.\n5. **Create a new password**: Once you've verified your identity, you'll be able to create a new password. Make sure it's strong and unique.\n6. **Confirm your new password**: You may be asked to confirm your new password by re-entering it.\n\nIf you're still having trouble, you can also try:\n\n* **Checking your email**: Look for a password reset email from the website or app.\n* **Contacting support**: Reach out to the website's or app's support team for assistance.\n* **Using a password manager**: If you use a password manager, you can try resetting your password through the manager.\n\nRemember to always choose a strong and unique password to keep your account secure!"
+      },
+      {
+        "role": "user",
+        "content": "thanks"
+      },
+      {
+        "role": "assistant",
+        "content": "I hope you're able to reset your password successfully. If you have any more questions or need further assistance, feel free to ask!"
       }
-    ]
+    ],
+    "princu": []
   }
 }

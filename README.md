@@ -1,6 +1,6 @@
 # AI Customer Support Chatbot
 
-[![Demo Video](https://img.youtube.com/vi/YOUR_VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+[![Demo Video](https://youtu.be/OHyD-gD7VPc)]
 
 A modern, interactive AI chatbot to simulate customer support conversations using FAQs, contextual memory, and escalation to human agents when AI cannot answer. Powered by Groq LLM, robust session management, and fuzzy FAQ matching.
 
@@ -76,8 +76,7 @@ Watch the demo to see the chatbot features in action including:
 - Automated escalation showing highlighted messages  
 - UI dark/light theme toggle and session history viewing  
 
-[![Watch the Demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
-
+[Watch the Demo](https://youtu.be/OHyD-gD7VPc)
 ---
 
 ## 💡 Future Improvements
